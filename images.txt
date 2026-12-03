@@ -4,6 +4,7 @@ alpine:latest
 golang:alpine
 golang:1.26.0
 golang:1.26-alpine
+golang:1.26.10-alpine
 node:18
 node:18.20.3
 node:20
